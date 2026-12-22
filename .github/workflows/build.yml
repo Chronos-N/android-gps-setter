@@ -22,3 +22,7 @@ jobs:
           cache: 'gradle'
       - run: chmod +x ./gradlew
       - run: ./gradlew assembleDebug test --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gps-setter-zh-apk
+          path: app/build/outputs/apk/**/debug/*.apk
