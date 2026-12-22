@@ -1,1 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
 
+    <!-- 主界面 -->
+    <string name="app_name">GPS Setter</string>
+    <string name="xposed_desc">基于 Xposed 框架的 GPS 模拟定位模块。</string>
+    <string name="search">搜索</string>
+    <string name="tab_teleport">瞬移</string>
+    <string name="tab_routes">路线</string>
+    <string name="tab_targets">目标应用</string>
+    <string name="tab_saved">收藏</string>
+    <string name="import_short">导入</string>
+    <string name="export_short">导出点位</string>
+    <string name="saved_empty">暂无收藏点位。在“瞬移”地图上选点后，点击星标即可收藏。</string>
+    <string name="saved_empty_routes">暂无收藏路线。可在“路线”页保存，或导入、粘贴 GPX / GeoJSON 轨迹。</string>
+    <string name="saved_empty_all">暂无收藏内容。可在“瞬移”地图上点击星标收藏点位，或在“路线”页保存路线。</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_spots">点位</string>
+    <string name="filter_routes">路线</string>
+    <string name="teleport_now">瞬移</string>
+    <string name="open_route">打开</string>
+    <string name="export_route">导出为 GPX</string>
+    <string name="delete_route">删除路线</string>
+    <string name="route_save">保存路线</string>
+    <string name="route_saved_fmt">已保存“%s”</string>
+    <string name="route_nothing_to_save">请先添加至少两个途经点</string>
+    <string name="route_exported">路线已导出</string>
+    <string name="deleted_fmt">已删除“%s”</string>
+    <string name="undo">撤销</string>
+    <string name="paste_import">粘贴 GPX 或 GeoJSON 轨迹</string>
+    <string name="import_unknown">不是有效的收藏、GPX 或 GeoJSON 文件</string>
+    <string name="imported_route">已导入路线</string>
+    <string name="module_active">模块已激活</string>
+    <string name="hook_settings">Hook 设置</string>
+    <string name="scope_title">作用域应用</string>
+    <string name="scope_add">添加应用</string>
+    <string name="scope_add_title">添加应用到作用域</string>
+    <string name="scope_search">搜索应用</string>
+    <string name="scope_system">系统框架</string>
+    <string name="scope_spoof">模拟此应用定位</string>
+    <string name="scope_remove">移除</string>
+    <string name="scope_remove_title">将 %s 移出作用域？</string>
+    <string name="scope_remove_message">模块将不再加载到该应用中。重启应用后生效（系统框架需重启手机）。</string>
+    <string name="scope_hint_system">系统级 Hook 会对所有应用生效。此处添加的应用还会启用应用内 Hook，用于拦截应用通过其他方式读取的位置。</string>
+    <string name="scope_hint_apps">系统级 Hook 已关闭，仅对以下应用生效。关闭单个开关即可立即恢复该应用的真实定位。</string>
+    <string name="scope_hint_reboot_off">你已关闭系统级 Hook。下次重启后停止生效，重启前仍会对所有应用模拟定位。</string>
+    <string name="scope_hint_reboot_on">你已开启系统级 Hook。下次重启后将对所有应用生效。</string>
+    <string name="scope_requested">请在 Xposed 框架的弹窗中批准此请求</string>
+    <string name="scope_added">已添加 %s，重启该应用即可加载 Hook。</string>
+    <string name="scope_failed">无法添加应用：%s</string>
+    <string name="process_fmt">%1$s · pid %2$d · %3$s</string>
+    <string name="process_current">最新</string>
+    <string name="process_stale">旧版本，请重启</string>
+    <string name="process_reloading">正在重载</string>
+    <string name="process_failed">加载失败</string>
+    <string name="process_none">尚未加载到任何进程</string>
+    <string name="start_mock">瞬移到此</string>
+    <string name="location_off_title">定位服务已关闭</string>
+    <string name="location_off_message">瞬移和路线模拟需要开启系统定位。关闭定位时，安卓不会向任何应用提供真实或模拟位置。</string>
+    <string name="turn_on_location">立即开启</string>
+    <string name="move_here">移动到此</string>
+    <string name="spoof_live">运行中 · 精度 %s 米</string>
+    <string name="spoof_idle">未启动 · 精度 %s 米</string>
+    <string name="jitter">坐标抖动</string>
+    <string name="jitter_off">关</string>
+    <string name="meters_fmt">%d 米</string>
+    <string name="copy_coords">复制坐标</string>
+    <string name="copied">已复制坐标</string>
+    <string name="paste">从剪贴板粘贴</string>
+    <string name="clipboard_empty">剪贴板为空</string>
+    <string name="invalid_coords">坐标超出有效范围</string>
+    <string name="nudge_north">向北微调</string>
+    <string name="nudge_south">向南微调</string>
+    <string name="nudge_east">向东微调</string>
+    <string name="nudge_west">向西微调</string>
+    <string name="nudge_step_desc">微调步长，点击切换</string>
+    <string name="address">默认地址</string>
+    <string name="favorites_exported">收藏点位已导出</string>
+    <string name="favorites_imported">已导入 %d 个收藏点位</string>
+    <string name="favorites_import_failed">无法读取该文件</string>
+    <string name="export_failed">导出失败</string>
+    <string name="address_not_found">未找到该地址</string>
+    <string name="cant_save">无法保存</string>
+    <string name="location_set">定位已设置</string>
+    <string name="accent_color">主题强调色</string>
+    <string name="route_speed">速度</string>
+    <string name="route_speed_fmt">%d km/h</string>
+    <string name="route_start">开始路线模拟</string>
+    <string name="route_pick_a">点击地图设置起点 A</string>
+    <string name="route_routing">正在规划路线…</string>
+    <string name="route_summary">%1$s · 约 %2$s</string>
+    <string name="route_no_road">未找到可用道路路线</string>
+    <string name="directions">路线导航</string>
+    <string name="route_travelling">正在移动</string>
+    <string name="route_swap">互换起点和终点</string>
+    <string name="route_cancel">取消路线</string>
+    <string name="route_details">详情</string>
+    <string name="route_b_placeholder">点击地图添加途经点</string>
+    <string name="route_travelled">已移动</string>
+    <string name="route_arrival">距到达</string>
+    <string name="route_locating">正在定位…</string>
+    <string name="route_undo">移除最后一个点</string>
+    <string name="route_variation">速度波动</string>
+    <string name="route_heading">航向</string>
+    <string name="route_options">速度、波动与模式，点击修改</string>
+    <string name="route_pause">暂停</string>
+    <string name="route_resume">继续</string>
+    <string name="route_paused">已暂停</string>
+    <string name="route_next">下一站点</string>
+    <string name="speed_walk">步行 4</string>
+    <string name="speed_run">跑步 10</string>
+    <string name="speed_bike">骑行 18</string>
+    <string name="speed_car">驾车 50</string>
+    <string name="mode_once">单次</string>
+    <string name="mode_loop">循环</string>
+    <string name="mode_pingpong">往返</string>
+    <plurals name="route_via">
+        <item quantity="other">%1$s · 途经 %2$d 个点</item>
+    </plurals>
+    <plurals name="route_stops">
+        <item quantity="other">%d 个途经点</item>
+    </plurals>
+    <string name="play_route">回放路线 (GPX)</string>
+    <string name="stop_route">停止路线</string>
+    <string name="route_channel">路线回放</string>
+    <string name="route_playing">正在回放路线</string>
+    <string name="route_empty">该文件中没有轨迹点</string>
+    <string name="tile_label">GPS Setter</string>
+    <string name="stop">停止</string>
+    <string name="favorite_tile_1">收藏点 1</string>
+    <string name="favorite_tile_2">收藏点 2</string>
+    <string name="favorite_tile_3">收藏点 3</string>
+    <string name="favorite_tile_default">收藏点 %d</string>
+    <string name="title">定位状态通知</string>
+    <string name="des">设置模拟定位后显示通知</string>
+    <string name="location_unset">已停止模拟定位</string>
+    <string name="no_internet">无网络连接</string>
+    <string name="getlocation_desc">在 1 公里与 100 米比例尺间切换，长按回到当前位置</string>
+    <string name="addfavorite_desc">添加收藏</string>
+
+    <!-- 错误提示 -->
+    <string name="error_xposed_module_missing">Xposed 模块未启用</string>
+    <string name="error_xposed_module_missing_desc">请在 LSPosed 管理器中启用此模块</string>
+
+    <!-- 关于 -->
+    <string name="about">关于</string>
+    <string name="about_info">开发者：\n@varma322 (2026)\n@jqssun (2024-2025)\n@Android1500 (2022-2023)\n\n基于 Xposed 框架的 GPS 模拟定位模块。</string>
+
+    <!-- 更新 -->
+    <string name="download_manager_description">正在下载更新</string>
+    <string name="update_button">更新</string>
+    <string name="update_available">发现新版本</string>
+    <string name="bs_update_download_failed">下载失败</string>
+
+    <!-- 对话框 -->
+    <string name="add_fav_dialog_title">添加收藏</string>
+    <string name="dialog_button_add">添加</string>
+    <string name="location_not_select">尚未选择位置</string>
+    <string name="save">保存</string>
+
+    <!-- 设置页 -->
+    <string name="settings">设置</string>
+    <string name="settings_of_accuracy">定位精度</string>
+    <string name="preference_category_general">常规</string>
+    <string name="enter_valid_input">请输入有效数字</string>
+    <string name="delete_favorite_item">删除收藏</string>
+    <string name="title_activity_settings">设置</string>
+    <string name="check_update">检查更新</string>
+    <string name="check_update_summary">自动从 GitHub 检查最新版本</string>
+    <string name="enable_joystick">启用悬浮摇杆</string>
+    <string name="enable_joystick_summary">使用悬浮摇杆控制移动（实验性）</string>
+    <string name="advanced_hook">Hook 系统定位</string>
+    <string name="advanced_summary">Hook 系统框架以获得更佳定位效果（需重启）</string>
+    <string name="app_update_failed">更新失败</string>
+    <string name="dark_theme">深色主题</string>
+
+    <!-- 地图类型选项 -->
+    <string-array name="map_type">
+        <item>标准地图</item>
+        <item>卫星地图</item>
+        <item>地形图</item>
+        <item>混合地图</item>
+    </string-array>
+
+</resources>
